@@ -1,0 +1,60 @@
+{
+  "ok": true,
+  "generated_at": "2026-07-13T00:00:00+10:00",
+  "version": "fixture",
+  "health": {
+    "date": "2026-07-13",
+    "steps": 8432,
+    "calories": 1450,
+    "calories_in": 1450,
+    "protein_g": 90,
+    "carbs_g": 150,
+    "fat_g": 45,
+    "active_energy_kcal": 620,
+    "resting_energy_kcal": 1500,
+    "total_energy_out_kcal": 2120,
+    "net_energy_kcal": -670,
+    "steps_target": 10000,
+    "calories_target": 2000,
+    "steps_unit": "steps",
+    "calories_unit": "kcal",
+    "synced_at": "2026-07-13T08:25:00.000Z"
+  },
+  "calendar": {
+    "date": "2026-07-13",
+    "events": [
+      { "external_id": "a1", "title": "COMP lecture", "time": "10:00", "start_minute": 600, "all_day": false, "start_at": "2026-07-13T00:00:00Z", "end_at": null, "calendar_name": "Uni" },
+      { "external_id": "a2", "title": "Lunch with Sam", "time": "13:00", "start_minute": 780, "all_day": false, "start_at": "2026-07-13T03:00:00Z", "end_at": null, "calendar_name": "Personal" },
+      { "external_id": "a3", "title": "Gym session", "time": "16:30", "start_minute": 990, "all_day": false, "start_at": "2026-07-13T06:30:00Z", "end_at": null, "calendar_name": "Personal" },
+      { "external_id": "a4", "title": "Assignment due", "time": "ALL DAY", "start_minute": -1, "all_day": true, "start_at": "2026-07-13T00:00:00Z", "end_at": null, "calendar_name": "Uni" }
+    ]
+  },
+  "weather": {
+    "has_data": true,
+    "temp_c": 18,
+    "feels_like_c": 16,
+    "condition": "PARTLY CLOUDY",
+    "icon": "partly_day",
+    "is_day": true
+  },
+  "lists": [
+    {
+      "key": "todo",
+      "title": "Chores",
+      "items": [
+        { "id": "1", "text": "Submit assignment", "done": false, "updated_at": "2026-07-13T08:00:00.000Z" },
+        { "id": "2", "text": "Call plumber", "done": false, "updated_at": "2026-07-13T07:30:00.000Z" },
+        { "id": "3", "text": "Charge Kindle", "done": true, "updated_at": "2026-07-13T07:00:00.000Z" }
+      ]
+    },
+    {
+      "key": "grocery",
+      "title": "Grocery",
+      "items": [
+        { "id": "4", "text": "Milk", "done": false, "updated_at": "2026-07-13T08:10:00.000Z" },
+        { "id": "5", "text": "Eggs", "done": false, "updated_at": "2026-07-13T08:11:00.000Z" },
+        { "id": "6", "text": "Spinach", "done": false, "updated_at": "2026-07-13T08:12:00.000Z" }
+      ]
+    }
+  ]
+}
