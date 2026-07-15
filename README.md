@@ -12,7 +12,8 @@ self-hosted backend.
 > Shortcuts) in place of chat-based input.
 
 <!-- Replace with a photo of your finished dashboard: -->
-![The dashboard running on a Kindle](docs/images/dashboard.jpg)
+<img width="1576" height="2100" alt="IMG_8995" src="https://github.com/user-attachments/assets/8fd43237-e64a-4e64-bc40-82d9c78eb867" />
+
 
 ---
 
