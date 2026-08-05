@@ -11,9 +11,8 @@ self-hosted backend.
 > weather tile, a calendar agenda, and an iPhone-native sync path (Apple
 > Shortcuts) in place of chat-based input.
 
-<!-- Replace with a photo of your finished dashboard: -->
-<img width="1576" height="2100" alt="IMG_8995" src="https://github.com/user-attachments/assets/8fd43237-e64a-4e64-bc40-82d9c78eb867" />
 
+<img width="1536" height="2048" alt="kindle_pic" src="https://github.com/user-attachments/assets/547f90c4-45aa-4cf4-b98e-17c9ed87b5c4" />
 
 ---
 
